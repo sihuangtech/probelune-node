@@ -7,7 +7,7 @@ RUN go mod download
 COPY . .
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/probelune-node ./cmd/node
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 RUN apk add --no-cache ca-certificates tzdata mtr traceroute libcap \
     && addgroup -S -g 65532 probelune && adduser -S -u 65532 -G probelune probelune \
     && mkdir /data && chown 65532:65532 /data
