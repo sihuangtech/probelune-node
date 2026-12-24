@@ -4,12 +4,13 @@
 
 Notable changes, grouped by version. Dates are release dates (UTC+8). Downloads and validation notes are on [GitHub Releases](https://github.com/sihuangtech/probelune-node/releases).
 
-## [Unreleased]
+## [0.1.2] - 2026-12-25
 
 ### Changed
 
 - Container build uses Go 1.27.5 (previously 1.27.3).
 - Container runtime uses Alpine 3.25.1 (previously 3.24.3).
+- Go modules updated, including `github.com/miekg/dns` 1.1.74 and `golang.org/x/net` 0.65.0.
 
 ## [0.1.1] - 2026-11-03
 
@@ -43,6 +44,6 @@ The v0.1.1 source snapshot was refreshed on 2026-11-04.
 
 - Certificate-lifetime assertions now fail when the response did not use TLS.
 
-[Unreleased]: https://github.com/sihuangtech/probelune-node/compare/v0.1.1...main
+[0.1.2]: https://github.com/sihuangtech/probelune-node/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/sihuangtech/probelune-node/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/sihuangtech/probelune-node/releases/tag/v0.1.0

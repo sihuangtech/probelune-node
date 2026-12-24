@@ -4,12 +4,13 @@
 
 按版本记录主要改动。日期为发布日期（UTC+8）。下载文件和验证说明见 [GitHub Releases](https://github.com/sihuangtech/probelune-node/releases)。
 
-## [未发布]
+## [0.1.2] - 2026-12-25
 
 ### 变更
 
 - 容器编译环境升级到 Go 1.27.5（原为 1.27.3）。
 - 容器运行环境升级到 Alpine 3.25.1（原为 3.24.3）。
+- 更新 Go 模块，包括 `github.com/miekg/dns` 1.1.74 和 `golang.org/x/net` 0.65.0。
 
 ## [0.1.1] - 2026-11-03
 
@@ -43,6 +44,6 @@ v0.1.1 的源码快照于 2026-11-04 更新过。
 
 - 响应未使用 TLS 时，证书有效期断言现在会判为失败。
 
-[未发布]: https://github.com/sihuangtech/probelune-node/compare/v0.1.1...main
+[0.1.2]: https://github.com/sihuangtech/probelune-node/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/sihuangtech/probelune-node/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/sihuangtech/probelune-node/releases/tag/v0.1.0

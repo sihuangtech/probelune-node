@@ -17,7 +17,7 @@ type Client struct {
 	HTTP                *http.Client
 }
 
-const Version = "0.1.1"
+const Version = "0.1.2"
 
 func New(base, nodeID, token string, allowHTTP bool) (*Client, error) {
 	u, err := url.Parse(base)
